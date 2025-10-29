@@ -1,3 +1,6 @@
+
+
+// app.js
 import express from "express";
 import jwt from "jsonwebtoken";
 import bcrypt from "bcrypt";
@@ -5,7 +8,7 @@ import bodyParser from "body-parser";
 import cors from "cors";
 
 const app = express();
-const PORT = 5000;
+const PORT = 5001;
 const JWT_SECRET = "your_jwt_secret"; // Usa una clave fuerte real en producción
 
 app.use(bodyParser.json());
@@ -52,3 +55,4 @@ app.get("/protected", verifyToken, (req, res) => {
 app.listen(PORT, () =>
     console.log(`Server running at http://localhost:${PORT}`)
 );
+
